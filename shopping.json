@@ -1,0 +1,18 @@
+{
+  "nome": "Shopping Center Norte",
+  "endereco": "Av. Central, 200",
+  "lojas": [
+    {
+      "id": 1,
+      "nome": "Loja de Roupas",
+      "categoria": "Vestuário",
+      "aberta": true
+    },
+    {
+      "id": 2,
+      "nome": "Cinema",
+      "categoria": "Entretenimento",
+      "aberta": true
+    }
+  ]
+}

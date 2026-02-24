@@ -1,0 +1,20 @@
+{
+  "deposito": "Depósito Central",
+  "localizacao": "Rua das Indústrias, 100",
+  "ferramentas": [
+    {
+      "id": 1,
+      "nome": "Martelo",
+      "marca": "Tramontina",
+      "quantidade": 50,
+      "precoUnitario": 35.90
+    },
+    {
+      "id": 2,
+      "nome": "Chave de Fenda",
+      "marca": "Vonder",
+      "quantidade": 80,
+      "precoUnitario": 18.50
+    }
+  ]
+}

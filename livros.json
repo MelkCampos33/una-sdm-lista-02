@@ -1,0 +1,19 @@
+{
+  "biblioteca": "Biblioteca Central",
+  "livros": [
+    {
+      "isbn": "978-85-333-0227-3",
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "anoPublicacao": 2008,
+      "disponivel": true
+    },
+    {
+      "isbn": "978-85-508-0460-6",
+      "titulo": "O Senhor dos Anéis",
+      "autor": "J.R.R. Tolkien",
+      "anoPublicacao": 1954,
+      "disponivel": false
+    }
+  ]
+}
